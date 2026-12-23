@@ -130,35 +130,7 @@ Developed a full-stack prototype connecting hotels with NGOs to facilitate surpl
 
 `React` `Java` `Spring Boot` `SQLite`
 
----
-
-### Smart Crop Advisor
-
-<sub>APPLIED AI · AGRICULTURAL TECHNOLOGY</sub>
-
-Developed a multilingual agricultural assistance application featuring soil and pest detection, weather insights, market information and AI-powered assistance.
-
-`React Native` `Python` `EfficientNetB0` `Supabase` `Gemini API`
-
----
-
-### FinShield
-
-<sub>MACHINE LEARNING · FINANCIAL TECHNOLOGY</sub>
-
-Developed a fraud detection system using machine learning classification, feature engineering and explainable AI techniques.
-
-`Python` `XGBoost` `LightGBM` `SHAP` `FastAPI`
-
----
-
-### Rash Driving Detection
-
-<sub>COMPUTER VISION · ROAD SAFETY</sub>
-
-Developed a computer vision prototype for detecting rash driving patterns with real-time object detection and emergency alert assistance.
-
-`Python` `OpenCV` `YOLOv5`
+[Explore Repository ↗](https://github.com/LikhitCrafts/Retention-intel-engine)
 
 <br/>
 
