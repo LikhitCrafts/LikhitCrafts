@@ -130,7 +130,7 @@ Developed a full-stack prototype connecting hotels with NGOs to facilitate surpl
 
 `React` `Java` `Spring Boot` `SQLite`
 
-[Explore Repository ↗](https://github.com/LikhitCrafts/Retention-intel-engine)
+[Explore Repository ↗](https://github.com/LikhitCrafts/FoodBridge)
 
 <br/>
 
