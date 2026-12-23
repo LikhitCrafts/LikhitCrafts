@@ -148,17 +148,6 @@ Developed a full-stack prototype connecting hotels with NGOs to facilitate surpl
 
 ## PROFESSIONAL EXPERIENCE
 
-### React Native Developer Intern
-
-**Cyces Innovation Labs LLP**
-
-<sub>JULY 2026 — PRESENT · CHENNAI, INDIA</sub>
-
-- Developed cross-platform application features and reusable UI components using React Native and TypeScript.
-- Worked with REST API integration, Git-based version control and Agile development workflows.
-
-<br/>
-
 ### AI & Backend Intern
 
 **Social Eagle Pvt Ltd**
@@ -179,11 +168,7 @@ Developed a full-stack prototype connecting hotels with NGOs to facilitate surpl
 | Achievement | Recognition |
 | :--- | :--- |
 | National-Level Idea Pitching Competition | **Second Place** among 50+ teams |
-| Smart India Hackathon 2025 | **Top 40** among 450+ teams |
 | NPTEL Big Data Computing | **Elite + Silver** — 81% |
-| Envision Hackathon | Mentored team to **9th place** among 70 teams |
-| IBM ZDatathon 2024 | Certificate of Appreciation |
-| Open National Karate Tournament | **Two-time Silver Medalist** |
 
 <br/>
 
