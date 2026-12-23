@@ -1,5 +1,7 @@
 
+<!-- ================================================== -->
 <!-- PROFESSIONAL HEADER -->
+<!-- ================================================== -->
 
 <div align="center">
 
@@ -24,11 +26,13 @@ Building intelligent systems and practical software solutions.
 
 </div>
 
----
+<br/>
 
-<!-- ABOUT ME -->
+<!-- ================================================== -->
+<!-- PROFILE OVERVIEW -->
+<!-- ================================================== -->
 
-## 01 — About Me
+## PROFILE OVERVIEW
 
 Information Technology undergraduate with hands-on experience in Artificial Intelligence, Machine Learning, Backend Engineering and Application Development.
 
@@ -40,11 +44,13 @@ Passionate about building intelligent systems and reliable software solutions th
 - **Focus Areas:** Applied AI, LLMs, RAG and Full-Stack Development
 - **Currently Exploring:** AI-powered applications and scalable software architecture
 
----
+<br/>
 
-<!-- ENGINEERING TOOLKIT -->
+<!-- ================================================== -->
+<!-- TECHNICAL EXPERTISE -->
+<!-- ================================================== -->
 
-## 02 — Engineering Toolkit
+## TECHNICAL EXPERTISE
 
 **Programming Languages**
 
@@ -82,11 +88,13 @@ Passionate about building intelligent systems and reliable software solutions th
 ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=FF6C37)
 
----
+<br/>
 
-<!-- SELECTED PROJECTS -->
+<!-- ================================================== -->
+<!-- SELECTED WORK -->
+<!-- ================================================== -->
 
-## 03 — Selected Projects
+## SELECTED WORK
 
 A selection of my work across artificial intelligence, machine learning and software engineering.
 
@@ -160,11 +168,13 @@ Developed a computer vision prototype for detecting rash driving patterns with r
 
 </div>
 
----
+<br/>
 
+<!-- ================================================== -->
 <!-- PROFESSIONAL EXPERIENCE -->
+<!-- ================================================== -->
 
-## 04 — Professional Experience
+## PROFESSIONAL EXPERIENCE
 
 ### React Native Developer Intern
 
@@ -186,11 +196,13 @@ Developed a computer vision prototype for detecting rash driving patterns with r
 - Worked on AI-powered document retrieval and backend development through prototype implementation.
 - Explored retrieval pipelines, LLM integration and intelligent response generation.
 
----
+<br/>
 
-<!-- ACHIEVEMENTS -->
+<!-- ================================================== -->
+<!-- ACHIEVEMENTS & RECOGNITION -->
+<!-- ================================================== -->
 
-## 05 — Achievements & Recognition
+## ACHIEVEMENTS & RECOGNITION
 
 | Achievement | Recognition |
 | :--- | :--- |
@@ -201,11 +213,13 @@ Developed a computer vision prototype for detecting rash driving patterns with r
 | IBM ZDatathon 2024 | Certificate of Appreciation |
 | Open National Karate Tournament | **Two-time Silver Medalist** |
 
----
+<br/>
 
-<!-- RESEARCH -->
+<!-- ================================================== -->
+<!-- RESEARCH & PUBLICATIONS -->
+<!-- ================================================== -->
 
-## 06 — Research & Publications
+## RESEARCH & PUBLICATIONS
 
 ### Location-Based Reminder App: Geofencing Productivity Tool
 
@@ -220,14 +234,17 @@ Research focused on location-aware reminder systems and the application of geofe
 | ISBN | 978-81-69206-65-5 |
 | Research Domain | Geofencing & Location-Based Systems |
 
----
+<br/>
 
-<!-- LEADERSHIP -->
+<!-- ================================================== -->
+<!-- LEADERSHIP & INVOLVEMENT -->
+<!-- ================================================== -->
 
-## 07 — Leadership & Community
+## LEADERSHIP & INVOLVEMENT
 
-**Head of Media & Technical Member**  
-Askleon Club — SRMIST
+### Head of Media & Technical Member
+
+**Askleon Club — SRMIST**
 
 <sub>AUGUST 2024 — PRESENT</sub>
 
@@ -235,18 +252,21 @@ Contributing to technical initiatives, media coordination and student-led activi
 
 <br/>
 
-**Project Research Collaborator**  
-VASANTHAM Federation for Differently Abled
+### Project Research Collaborator
+
+**VASANTHAM Federation for Differently Abled**
 
 <sub>MAY 2025 — JUNE 2025</sub>
 
 Contributed to collaborative research initiatives focused on technology and social impact.
 
----
+<br/>
 
+<!-- ================================================== -->
 <!-- CERTIFICATIONS -->
+<!-- ================================================== -->
 
-## 08 — Certifications
+## CERTIFICATIONS
 
 | Certification | Issuing Organization |
 | :--- | :--- |
@@ -255,11 +275,13 @@ Contributed to collaborative research initiatives focused on technology and soci
 
 [View Portfolio & Certifications ↗](https://likhitcrafts.github.io/)
 
----
+<br/>
 
-<!-- GITHUB ACTIVITY -->
+<!-- ================================================== -->
+<!-- DEVELOPMENT ACTIVITY -->
+<!-- ================================================== -->
 
-## 09 — GitHub Activity
+## DEVELOPMENT ACTIVITY
 
 <div align="center">
 
@@ -302,11 +324,13 @@ Contributed to collaborative research initiatives focused on technology and soci
 
 </div>
 
----
+<br/>
 
-<!-- CONTACT -->
+<!-- ================================================== -->
+<!-- CONNECT -->
+<!-- ================================================== -->
 
-## 10 — Let's Connect
+## CONNECT
 
 Open to professional opportunities and technical collaborations in Artificial Intelligence, Machine Learning, Backend Engineering and Software Development.
 
@@ -320,6 +344,8 @@ Open to professional opportunities and technical collaborations in Artificial In
 [![Resume](https://img.shields.io/badge/RESUME-18181B?style=for-the-badge&logo=readme&logoColor=white)](https://likhitcrafts.github.io/resume.pdf)
 
 <br/><br/>
+
+---
 
 <sub>LIKHIT KUMAR S S &nbsp;·&nbsp; ARTIFICIAL INTELLIGENCE & SOFTWARE ENGINEERING</sub>
 
