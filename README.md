@@ -1,282 +1,162 @@
 
-<div align="center">
+<!-- PROFILE HEADER -->
+
+<sub>ARTIFICIAL INTELLIGENCE & SOFTWARE ENGINEERING</sub>
 
 # Likhit Kumar S S
 
 **Aspiring AI Engineer & Software Developer**
 
-Building intelligent systems and practical software solutions.
+Exploring intelligence. Engineering solutions.
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://likhitcrafts.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/likhit-ss)
-[![Email](https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:likhit9319@gmail.com)
-[![Resume](https://img.shields.io/badge/RESUME-18181B?style=for-the-badge&logo=readme&logoColor=white)](https://likhitcrafts.github.io/resume.pdf)
-
-<br/>
-
-`Artificial Intelligence` · `Backend Engineering` · `Full-Stack Development`
-
-Chennai, India
-
-</div>
+[Portfolio ↗](https://likhitcrafts.github.io/) &nbsp;·&nbsp;
+[LinkedIn ↗](https://www.linkedin.com/in/likhit-ss) &nbsp;·&nbsp;
+[Resume ↗](https://likhitcrafts.github.io/resume.pdf) &nbsp;·&nbsp;
+[Contact ↗](mailto:likhit9319@gmail.com)
 
 ---
 
-## 01 — About Me
+<!-- PROFILE -->
 
-I am an Information Technology undergraduate with hands-on experience in Artificial Intelligence, Machine Learning, Backend Engineering, and Application Development.
+## Profile
 
-My work focuses on building intelligent systems, developing reliable software solutions, and transforming real-world problems into practical applications.
+Information Technology undergraduate with practical experience in artificial intelligence, machine learning, backend engineering and application development.
 
-- **Education:** B.Tech in Information Technology | SRMIST
-- **Academic Performance:** 8.88/10 CGPA
-- **Experience:** AI & Backend Development and React Native Development
-- **Interests:** Applied AI, LLMs, RAG, Backend Engineering and Full-Stack Development
-- **Currently Exploring:** AI-powered applications and scalable software architecture
+Interested in building intelligent applications, reliable backend systems and technology-driven solutions to real-world problems.
 
----
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h2>8.88</h2>
+      <sub>ACADEMIC CGPA / 10</sub>
+    </td>
+    <td align="center" width="33%">
+      <h2>02</h2>
+      <sub>INDUSTRY INTERNSHIPS</sub>
+    </td>
+    <td align="center" width="33%">
+      <h2>01</h2>
+      <sub>RESEARCH PUBLICATION</sub>
+    </td>
+  </tr>
+</table>
 
-## 02 — Engineering Toolkit
+**Education:** B.Tech in Information Technology · SRM Institute of Science and Technology
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" alt="Programming Languages"/>
-
-### Artificial Intelligence & Machine Learning
-
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-18181B?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-18181B?style=flat-square&logo=scikitlearn)
-![Pandas](https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy)
-![FAISS](https://img.shields.io/badge/FAISS-18181B?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-18181B?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-18181B?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-18181B?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-18181B?style=flat-square&logo=opencv)
-
-### Frontend & Application Development
-
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite&theme=dark" alt="Frontend Technologies"/>
-
-`React Native` · `Responsive Web Development`
-
-### Backend & API Development
-
-<img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,flask&theme=dark" alt="Backend Technologies"/>
-
-`REST APIs` · `API Integration` · `Object-Oriented Programming`
-
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase&theme=dark" alt="Databases"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Development Tools"/>
+**Focus Areas:** Applied AI · Backend Engineering · Software Development
 
 ---
 
-## 03 — Selected Projects
+<!-- TECHNICAL STACK -->
 
-### Document-Based RAG System
+## Technical Stack
 
-**Artificial Intelligence · Information Retrieval**
-
-Developed a document retrieval prototype using PDF text extraction, semantic search, vector embeddings, knowledge graphs and LLM exploration.
-
-`Python` `FAISS` `NLP` `Sentence Transformers` `SQLite`
-
-[Explore Repository →](https://github.com/LikhitCrafts/Rag-system)
-
----
-
-### Retention Intel Engine
-
-**Machine Learning · Predictive Analytics**
-
-Built an end-to-end machine learning pipeline to predict customer churn risk using Random Forest classification, integrated with REST APIs and automated testing.
-
-`Python` `Scikit-learn` `Pandas` `FastAPI` `Pytest`
-
-[Explore Repository →](https://github.com/LikhitCrafts/Retention-intel-engine)
-
----
-
-### FoodBridge
-
-**Full-Stack Development · Social Impact**
-
-Developed a full-stack prototype connecting hotels with NGOs to facilitate surplus food redistribution through a simplified posting and claiming workflow.
-
-`React` `Java` `Spring Boot` `SQLite`
-
----
-
-### Smart Crop Advisor
-
-**Applied AI · Agricultural Technology**
-
-Developed a multilingual agricultural assistance application featuring soil and pest detection, weather insights, market information and AI-powered assistance.
-
-`React Native` `Python` `EfficientNetB0` `Supabase` `Gemini API`
-
----
-
-### FinShield
-
-**Machine Learning · Financial Technology**
-
-Developed a fraud detection system using machine learning classification, feature engineering and explainable AI techniques.
-
-`Python` `XGBoost` `LightGBM` `SHAP` `FastAPI`
-
----
-
-### Rash Driving Detection
-
-**Computer Vision · Road Safety**
-
-Developed a computer vision prototype for detecting rash driving patterns, incorporating real-time object detection and emergency alert assistance.
-
-`Python` `OpenCV` `YOLOv5`
-
----
-
-<div align="center">
-
-[![View Repositories](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LikhitCrafts?tab=repositories)
-
-</div>
-
----
-
-## 04 — Professional Experience
-
-### React Native Developer Intern
-
-**Cyces Innovation Labs LLP**
-
-*July 2026 — Present | Chennai, India*
-
-- Developed cross-platform application features using React Native and TypeScript.
-- Worked with reusable UI components, REST API integration and collaborative development workflows.
-- Gained practical experience in Git-based version control and Agile development.
-
-### AI & Backend Intern
-
-**Social Eagle Pvt Ltd**
-
-*December 2025 — January 2026*
-
-- Explored AI-powered document retrieval and backend development through prototype implementation.
-- Gained practical experience in retrieval pipelines, LLM integration and intelligent response generation.
-
----
-
-## 05 — Achievements & Recognition
-
-| Achievement | Recognition |
+| Domain | Technologies |
 | :--- | :--- |
-| National-Level Idea Pitching Competition | Second Place among 50+ teams |
-| Smart India Hackathon 2025 | Top 40 among 450+ teams |
-| NPTEL Big Data Computing | Elite + Silver — 81% |
+| **Languages** | Python · Java · JavaScript · TypeScript |
+| **AI & ML** | Scikit-learn · FAISS · Pandas · NLP · RAG · LLMs |
+| **Development** | React · React Native · Spring Boot · FastAPI · Node.js |
+| **Data & Tools** | MySQL · SQLite · Supabase · Git |
+
+<br/>
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" alt="Python" title="Python"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="36" alt="Java" title="Java"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="36" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="36" alt="Scikit-learn" title="Scikit-learn"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" alt="React" title="React"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="36" alt="Spring Boot" title="Spring Boot"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="36" alt="FastAPI" title="FastAPI"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="36" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" alt="Git" title="Git"/>
+</p>
+
+---
+
+<!-- SELECTED PROJECTS -->
+
+## Selected Work
+
+A selection of projects across artificial intelligence, predictive analytics and software engineering.
+
+| Project | Overview | Technology |
+| :--- | :--- | :--- |
+| **[Document-Based RAG System ↗](https://github.com/LikhitCrafts/Rag-system)** | Document intelligence using semantic retrieval, vector embeddings and knowledge graphs. | `Python` `FAISS` `NLP` |
+| **[Retention Intel Engine ↗](https://github.com/LikhitCrafts/Retention-intel-engine)** | Customer churn prediction with an end-to-end ML pipeline and REST API integration. | `Scikit-learn` `FastAPI` |
+| **FoodBridge** | Full-stack prototype facilitating surplus food redistribution between hotels and NGOs. | `React` `Spring Boot` `SQLite` |
+| **Smart Crop Advisor** | Multilingual AI-powered agricultural assistance and crop intelligence. | `React Native` `Python` `Gemini` |
+| **FinShield** | Machine learning-based fraud detection with explainable predictions. | `XGBoost` `LightGBM` `SHAP` |
+| **Rash Driving Detection** | Computer vision prototype for road safety and emergency alert assistance. | `OpenCV` `YOLOv5` |
+
+[Explore all repositories →](https://github.com/LikhitCrafts?tab=repositories)
+
+---
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+## Experience
+
+**Cyces Innovation Labs LLP**  
+React Native Developer Intern  
+<sub>JUL 2026 — PRESENT · CHENNAI, INDIA</sub>
+
+Developing cross-platform application features, reusable UI components and REST API integrations using React Native and TypeScript.
+
+<br/>
+
+**Social Eagle Pvt Ltd**  
+AI & Backend Intern  
+<sub>DEC 2025 — JAN 2026</sub>
+
+Worked on AI-powered retrieval prototypes, backend development and exploration of LLM-based intelligent response systems.
+
+---
+
+<!-- ACHIEVEMENTS AND RESEARCH -->
+
+## Recognition & Research
+
+| Recognition | Distinction |
+| :--- | :--- |
+| National-Level Idea Pitching Competition | **Second Place** · 50+ teams |
+| Smart India Hackathon 2025 | **Top 40** · 450+ teams |
+| NPTEL Big Data Computing | **Elite + Silver** · 81% |
 | Envision Hackathon | Mentored team to 9th place among 70 teams |
 | IBM ZDatathon 2024 | Certificate of Appreciation |
 | Open National Karate Tournament | Two-time Silver Medalist |
 
----
+### Research Publication
 
-## 06 — Research & Publications
+**Location-Based Reminder App: Geofencing Productivity Tool**
 
-### Location-Based Reminder App: Geofencing Productivity Tool
+3rd International Conference — ICAEM 2026
 
-**3rd International Conference — ICAEM 2026**
+Research exploring location-aware reminders and contextual productivity through geofencing technology.
 
-Research focused on location-aware reminder systems and the application of geofencing technology to improve productivity and contextual task management.
+<sub>APRIL 2026 &nbsp;·&nbsp; ISBN: 978-81-69206-65-5</sub>
 
-| Publication Details | |
-| :--- | :--- |
-| Conference | ICAEM 2026 |
-| Published | April 2026 |
-| ISBN | 978-81-69206-65-5 |
-| Research Domain | Geofencing & Location-Based Systems |
+### Leadership
 
----
+- **Head of Media & Technical Member** — Askleon Club, SRMIST
+- **Project Research Collaborator** — VASANTHAM Federation for Differently Abled
 
-## 07 — Leadership & Community
-
-### Head of Media & Technical Member
-
-**Askleon Club — SRMIST**
-
-*August 2024 — Present*
-
-Contributing to technical initiatives, media coordination, team collaboration and student-led activities.
-
-### Project Research Collaborator
-
-**VASANTHAM Federation for Differently Abled**
-
-*May 2025 — June 2025*
-
-Contributed to collaborative research initiatives focused on technology and social impact.
+[Explore achievements, certifications and research →](https://likhitcrafts.github.io/)
 
 ---
 
-## 08 — Certifications
+<!-- CONTACT -->
 
-| Certification | Issuing Organization |
-| :--- | :--- |
-| Big Data Computing — Elite + Silver | NPTEL |
-| ZDatathon 2024 — Certificate of Appreciation | IBM |
+## Connect
 
-[View Portfolio & Certifications →](https://likhitcrafts.github.io/)
+Open to opportunities in applied AI, machine learning, backend engineering and software development.
 
----
-
-## 09 — GitHub Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LikhitCrafts&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=LikhitCrafts&show_icons=true&theme=default&hide_border=true&hide_rank=true" alt="GitHub Statistics"/>
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LikhitCrafts&layout=compact&theme=github_dark&hide_border=true"/>
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LikhitCrafts&layout=compact&theme=default&hide_border=true" alt="Most Used Languages"/>
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=LikhitCrafts&theme=github-compact&hide_border=true&area=true"/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=LikhitCrafts&theme=github-light&hide_border=true&area=true" alt="Contribution Activity"/>
-</picture>
-
-</div>
+[Portfolio](https://likhitcrafts.github.io/) &nbsp;·&nbsp;
+[LinkedIn](https://www.linkedin.com/in/likhit-ss) &nbsp;·&nbsp;
+[Email](mailto:likhit9319@gmail.com) &nbsp;·&nbsp;
+[Resume](https://likhitcrafts.github.io/resume.pdf)
 
 ---
 
-## 10 — Let's Connect
-
-I am interested in opportunities involving Artificial Intelligence, Machine Learning, Backend Engineering and Software Development.
-
-Open to professional opportunities, technical collaborations and meaningful engineering projects.
-
-<div align="center">
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://likhitcrafts.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/likhit-ss)
-[![Email](https://img.shields.io/badge/EMAIL-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:likhit9319@gmail.com)
-[![Resume](https://img.shields.io/badge/RESUME-18181B?style=for-the-badge&logo=readme&logoColor=white)](https://likhitcrafts.github.io/resume.pdf)
-
-<br/><br/>
-
-<sub>LIKHIT KUMAR S S · ARTIFICIAL INTELLIGENCE & SOFTWARE ENGINEERING</sub>
-
-</div>
+<sub>LIKHIT KUMAR S S &nbsp; / &nbsp; CHENNAI, INDIA</sub>
