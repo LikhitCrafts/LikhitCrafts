@@ -225,14 +225,16 @@ Contributed to collaborative research initiatives focused on technology and soci
 
 ## CERTIFICATIONS
 
-| Certification | Issuing Organization |
-| :--- | :--- |
-| Big Data Computing — Elite + Silver | NPTEL |
-| ZDatathon 2024 — Certificate of Appreciation | IBM |
+| Certification | Issuing Organization | Issued |
+| :--- | :--- | :--- |
+| Big Data Computing — **Elite + Silver (81%)** | NPTEL | October 2025 |
+| Introduction to Back-End Development | Meta | June 2025 |
+| Computing using Python | NPTEL | April 2024 |
 
 [View Portfolio & Certifications ↗](https://likhitcrafts.github.io/)
 
 <br/>
+
 
 <!-- ================================================== -->
 <!-- DEVELOPMENT ACTIVITY -->
